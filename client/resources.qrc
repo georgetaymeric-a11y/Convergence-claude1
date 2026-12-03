@@ -1,0 +1,39 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/gauge_off.svg</file>
+        <file>images/gauge_on.svg</file>
+        <file>images/gauge_pressed.svg</file>
+        <file>images/pump_cryo_off.svg</file>
+        <file>images/pump_cryo_on.svg</file>
+        <file>images/pump_cryo_pressed.svg</file>
+        <file>images/pump_roots_off.svg</file>
+        <file>images/pump_roots_on.svg</file>
+        <file>images/pump_roots_pressed.svg</file>
+        <file>images/pump_scroll_off.svg</file>
+        <file>images/pump_scroll_on.svg</file>
+        <file>images/pump_scroll_pressed.svg</file>
+        <file>images/pump_tmp_off.svg</file>
+        <file>images/pump_tmp_on.svg</file>
+        <file>images/pump_tmp_pressed.svg</file>
+        <file>images/valve_gate_off.svg</file>
+        <file>images/valve_gate_on.svg</file>
+        <file>images/valve_gate_pressed.svg</file>
+        <file>images/valve_gate_V_off.svg</file>
+        <file>images/valve_gate_V_on.svg</file>
+        <file>images/valve_gate_V_pressed.svg</file>
+        <file>images/valve_off.svg</file>
+        <file>images/valve_on.svg</file>
+        <file>images/valve_pressed.svg</file>
+        <file>images/valve_V_off.svg</file>
+        <file>images/valve_V_on.svg</file>
+        <file>images/valve_V_pressed.svg</file>
+        <file>images/source_off.svg</file>
+        <file>images/source_on.svg</file>
+        <file>images/source_pressed.svg</file>
+        <file>images/pump_roots_offing.svg</file>
+        <file>images/valve_gate_offing.svg</file>
+        <file>images/valve_gate_V_offing.svg</file>
+        <file>images/valve_offing.svg</file>
+        <file>images/valve_V_offing.svg</file>
+    </qresource>
+</RCC>

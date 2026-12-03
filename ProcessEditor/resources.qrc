@@ -1,0 +1,15 @@
+<RCC>
+    <qresource>
+        <file>icons/arrow-down.svg</file>
+        <file>icons/arrow-up.svg</file>
+        <file>icons/paste.svg</file>
+        <file>icons/copy.svg</file>
+        <file>icons/edit.svg</file>
+        <file>icons/new_process.svg</file>
+        <file>icons/new_processitem.svg</file>
+        <file>icons/open.svg</file>
+        <file>icons/save.svg</file>
+        <file>icons/share.svg</file>
+        <file>icons/trash.svg</file>
+    </qresource>
+</RCC>

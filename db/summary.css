@@ -1,0 +1,45 @@
+body { font-size: 12pt; font-family: sans-serif; color: black; }
+#log-viewer { display: none; position: fixed; z-index: 1; width: 900px; left: 500px; background: white; border: 1px solid #aaa; border-radius: 15px; padding: 20px; }
+#log-viewer-plot { width: 730px; display: inline-block; vertical-align: top; }
+#log-viewer-plot > button { vertical-align: top; }
+#log-viewer-plot > input { vertical-align: top; }
+#log-viewer-plot > span { vertical-align: top; }
+#log-viewer-cols { width: 160px; display: inline-block; vertical-align: top; }
+.process { margin: 5px; margin-top: 20px; }
+.date { display: inline-block; width: 85px; vertical-align: top; }
+.time { display: inline-block; width: 70px; color: #CCC; vertical-align: top; }
+.process_name { display: inline-block; width: 150px; text-wrap: wrap; word-break: break-all; vertical-align: top; }
+.layers { display: inline-block; }
+.centered { display: flex; align-items: center; }
+.layer { }
+.stack { height: 22px; padding: 5px; }
+.material { display: inline-block; width: 120px; }
+.freq	{ display: inline-block; width: 220px; }
+.angle	{ display: inline-block; width: 190px; font-style: italic; }
+.current { display: inline-block; width: 80px; }
+.pressure { display: inline-block; width: 120px; }
+.loop { position: relative; right: 815px; text-align: right; }
+.cosputt { position: relative; right: 815px; text-align: right; }
+.Cu { background: #FF9900; }
+.Co { background: #00FFFF; }
+.Pt { background: #FF00FF; }
+.Ta { background: #FFCC99; }
+.Al { background: #CCFFCC; }
+.Tb { background: #99CC00; }
+.Mn80Ir20 { background: #99CCFF; }
+.Co60Fe20B20 { background: #CC99FF; }
+.Py { background: #C0C0C0; }
+.Ru { background: #FFFF00; }
+.Pd { background: #FF0000; }
+.Mg { background: #CCFFFF; }
+.W { background: #A8A400; }
+.Hf { background: #CC9900; }
+.Ni { background: #00FF00; }
+.MgO { background: #FFFF99; }
+.Cr { background: #CC00CC; color: white; }
+.Si { background: #0000FF; color: white; }
+.Ge { background: #996633; color: white; }
+.Nb { background: #008000; color: white; }
+.Fe { background: #CC3300; color: white; }
+.Mn { background: #6600CC; color: white; }
+.Sn { background: #777777; color: white; }

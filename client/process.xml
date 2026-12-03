@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<move>
+	<from>load-lock</from>
+	<to>sputtering</to>
+</move>
+<layer>
+	<material>Pt</material>
+	<thickness>1.0</thickness>
+	<power>DC</power>
+	<current>100</current>
+	<pressure>2e-3</pressure>
+	<gas>Ar</gas>
+	<flow>50</flow>
+	<sh_rotation_freq>4</sh_rotation_freq>
+</layer>
+<pressure>3e-2</pressure>
+<gas_open>
+	<gas>Ar</gas>
+	<flow>50</flow>
+</gas_open>
+<sh_rotation_freq>4</sh_rotation_freq>
+<power_on>
+	<material>Co</material>
+	<power>DC</power>
+	<current>100</current>
+</power_on>
+<wait>5.0</wait>
+<power_on>
+	<material>Co</material>
+	<power>DC</power>
+	<current>70</current>
+</power_on>
+<shutter_open>
+	<material>Co</material>
+</shutter_open>
+<wait>5.0</wait>
+<shutter_close>
+	<material>Co</material>
+</shutter_close>
+<power_off>
+	<material>Co</material>
+</power_off>
+<gas_close>
+	<gas>Ar</gas>
+</gas_close>
+<pressure>0 </pressure>
+<move>
+	<from>sputtering</from>
+	<to>load-lock</to>
+</move>
